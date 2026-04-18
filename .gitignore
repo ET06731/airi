@@ -122,4 +122,6 @@ plugins-development
 
 #ia
 GEMINI.md
+
+.doc/*
 .agent/*

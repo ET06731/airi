@@ -1,0 +1,27 @@
+{
+  "name": "@proj-airi/airi-plugin-opencode",
+  "type": "module",
+  "version": "0.8.1-beta.12",
+  "private": true,
+  "description": "AIRI plugin for OpenCode bidirectional integration",
+  "bin": {
+    "airi-plugin-opencode": "./dist/run.js"
+  },
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsx ./src/run.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@guiiai/logg": "catalog:",
+    "@opencode-ai/sdk": "^0.0.3",
+    "@proj-airi/server-sdk": "workspace:*",
+    "cac": "^6.7.14",
+    "debug": "^4.4.3",
+    "destr": "^2.0.5",
+    "undici": "catalog:"
+  },
+  "devDependencies": {
+    "tsx": "^4.21.0"
+  }
+}

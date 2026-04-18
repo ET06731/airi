@@ -13,6 +13,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "catalog:",
     "@guiiai/logg": "catalog:",
     "@proj-airi/server-sdk": "workspace:*",
     "cac": "^6.7.14",
